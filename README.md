@@ -58,7 +58,13 @@ Dans le secteur 2, l'allure est réglée par le niveau : on ne peut ni accélér
 
 ## Manettes
 
-Xbox, PlayStation 4 et 5, manettes MFi (iPhone, iPad, Mac), Switch Pro, et la plupart des autres, sur ordinateur, Android, iPhone et iPad.
+Xbox, PlayStation 4 et 5, Switch Pro, 8BitDo, Backbone, Razer Kishi, GameSir, manettes MFi (iPhone, iPad, Mac), et la plupart des autres, sur ordinateur, Android, iPhone et iPad.
+
+Sur un téléphone :
+
+1. reliez la manette, en Bluetooth ou par câble ;
+2. ouvrez le jeu, et appuyez sur un de ses boutons : avant cela, le navigateur ne la montre pas au jeu ;
+3. sur iPhone et iPad, touchez l'écran une fois pour avoir le son.
 
 | Action | Xbox | PlayStation |
 |---|---|---|
@@ -70,8 +76,11 @@ Xbox, PlayStation 4 et 5, manettes MFi (iPhone, iPad, Mac), Switch Pro, et la pl
 | Pause | Menu | Options |
 | Options de l'écran titre (scores, niveaux…) | Gauche, droite, puis A | Gauche, droite, puis Croix |
 
-Les consignes à l'écran prennent le nom des boutons de la manette utilisée. Les manettes qui le savent vibrent quand le vaisseau est touché, et sous les pas du général Melchior.
-Sur iPhone et iPad, appuyez d'abord sur un bouton de la manette : Safari ne la montre au jeu qu'à ce moment-là.
+Les consignes à l'écran prennent le nom des boutons de la manette utilisée. Les manettes qui le savent vibrent quand le vaisseau est touché, et sous les pas du général Melchior (pas sur iPhone : Safari ne le permet pas).
+
+**Un bouton se trompe ?** Sur l'écran titre, ouvrez « MANETTE » : vos boutons s'allument quand vous les pressez, et « RÉGLER LES BOUTONS » permet de tous les choisir.
+**Rien ne se passe ?** Beaucoup de manettes ont plusieurs modes, choisis à l'allumage : essayez MFi, Xbox ou Android.
+Si la manette se débranche, la partie se met en pause.
 
 Le son démarre au premier appui sur une touche ou au premier toucher : c'est une règle des navigateurs.
 
