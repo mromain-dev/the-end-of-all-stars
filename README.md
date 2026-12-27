@@ -157,7 +157,8 @@ Le code source est développé à part ; ne modifiez pas `index.html` ici, il es
 
 ## Licence et mentions
 
-Jeu sous licence CC BY-NC-SA 4.0 : partage et modification permis en citant Infinite Mega Stars, sans usage commercial, sous la même licence (voir [LICENSE](LICENSE)).
+Le code est sous licence [Apache 2.0](LICENSE) : toute reprise garde la mention du fichier [NOTICE](NOTICE), Mathieu Romain, Infinite Mega Stars.
+Les images, la musique, les textes, l'histoire et les personnages : tous droits réservés, voir [LICENCE-CONTENUS](LICENCE-CONTENUS). Jouer, filmer et publier des captures est permis, en citant le jeu.
 Moteur Phaser, sous licence MIT.
 
 Sprites : illustrations générées par IA, retouchées à la main.
